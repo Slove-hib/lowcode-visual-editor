@@ -1,0 +1,134 @@
+/* 全局样式重置 */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f5f5f5;
+    height: 100vh;
+    overflow: hidden;
+}
+
+/* 整体应用容器 - 三栏布局 */
+.app-container {
+    display: flex;
+    height: 100vh;
+}
+
+/* 侧边栏通用样式 */
+.sidebar {
+    width: 260px;
+    background-color: #ffffff;
+    border: 1px solid #e0e0e0;
+    padding: 16px;
+    overflow-y: auto;
+}
+
+.sidebar h3 {
+    margin-bottom: 20px;
+    color: #333333;
+    font-size: 16px;
+    font-weight: 600;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 10px;
+}
+
+/* 左侧组件库 */
+.left-sidebar {
+    border-right: none;
+}
+
+/* 中间画布区域 */
+.canvas-container {
+    flex: 1;
+    padding: 24px;
+    background-color: #f0f2f5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.canvas {
+    width: 1200px;
+    height: 800px;
+    background-color: #ffffff;
+    border: 1px solid #d9d9d9;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+    position: relative;
+    overflow: hidden;
+}
+
+/* 右侧属性面板 */
+.right-sidebar {
+    border-left: none;
+}
+
+.properties-panel {
+    color: #666666;
+    font-size: 14px;
+}
+
+/* 左侧组件库：组件项 */
+.component-item {
+    padding: 10px 12px;
+    border: 1px solid #e3e3e3;
+    border-radius: 8px;
+    background: #fff;
+    cursor: grab;
+    user-select: none;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease, transform 0.2s ease;
+}
+
+.component-item:hover {
+    border-color: #bdbdbd;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+    transform: translateY(-1px);
+}
+
+.component-item:active {
+    cursor: grabbing;
+}
+
+/* 画布中的组件 */
+.canvas-component {
+    position: absolute;
+    border: 1px solid #ddd;
+    background: #fff;
+    cursor: move;
+    padding: 8px;
+}
+
+.property-group {
+    margin-bottom: 20px;
+    padding-bottom: 16px;
+    border-bottom: 1px solid #eee;
+}
+
+.property-group h4 {
+    margin-bottom: 12px;
+    color: #333;
+    font-size: 14px;
+}
+
+.property-item {
+    margin-bottom: 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.property-item label {
+    font-size: 12px;
+    color: #666;
+}
+
+.property-item input,
+.property-item textarea {
+    padding: 6px 8px;
+    border: 1px solid #d9d9d9;
+    border-radius: 4px;
+    font-size: 14px;
+}
